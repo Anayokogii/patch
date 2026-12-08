@@ -1,5 +1,81 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "Change app icon",
+      "description": "Replaces the launcher icon of any app with your own PNG.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": null,
+      "options": [
+        {
+          "key": "customIcon",
+          "title": "Custom icon",
+          "description": "A square PNG, ideally 1024x1024.",
+          "required": false,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "iconPadding",
+          "title": "Icon padding",
+          "description": "Percent of space added on each side. Use None if your PNG already has a background.",
+          "required": false,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "17",
+          "values": {
+            "None (full bleed)": "0",
+            "Small": "10",
+            "Normal": "17",
+            "Large": "24"
+          }
+        },
+        {
+          "key": "iconBackground",
+          "title": "Background color",
+          "description": "Hex color shown behind transparent areas, for example #000000.",
+          "required": false,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "#000000",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Example Patch",
+      "description": "Example patch to start with.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.example.app",
+          "name": "XYZ app",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.0.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
 }
