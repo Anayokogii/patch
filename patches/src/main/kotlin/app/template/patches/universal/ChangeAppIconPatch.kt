@@ -128,3 +128,4 @@ val changeAppIconPatch = patch(
         }
     }
 }
+feat: add change app icon patch
